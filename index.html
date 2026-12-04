@@ -1,47 +1,14 @@
 <!doctype html>
 <html lang="hy">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#071a32">
-<meta name="description" content="TorrentoTeam — Minecraft թիմի ձմեռային համայնք">
-<title>TorrentoTeam • Winter Edition</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Armenian:wght@400;600;700;800&display=swap');
-:root{--bg:#06172c;--panel:rgba(12,39,67,.78);--line:rgba(174,220,255,.17);--ice:#9fe4ff;--blue:#4aa9e8;--white:#f1f9ff;--muted:#a9c4d8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);font-family:Manrope,'Noto Sans Armenian',sans-serif;background:radial-gradient(ellipse at 50% -10%,#174b73 0,transparent 48%),linear-gradient(180deg,#071b32,#061326 65%,#091e35);min-height:100vh;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.4;background-image:radial-gradient(#dff8ff 1px,transparent 1.5px),radial-gradient(#dff8ff 1px,transparent 1.5px);background-size:73px 73px,113px 113px;background-position:0 0,35px 48px;animation:snow 24s linear infinite;z-index:0}@keyframes snow{to{background-position:0 500px,35px 548px}}
-header,main,footer{position:relative;z-index:1}.top{display:flex;align-items:center;justify-content:space-between;padding:20px clamp(18px,5vw,76px);border-bottom:1px solid var(--line);backdrop-filter:blur(16px);position:sticky;top:0;background:#071a32c9;z-index:5}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.08em}.logo{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#dff8ff,#5ab6ed);color:#08213a;font-size:23px;box-shadow:0 0 28px #66caff55}.brand small{display:block;color:var(--ice);font-size:9px;letter-spacing:.24em;margin-top:3px}
-button,.btn{font:inherit;border:0;cursor:pointer;text-decoration:none}.menuBtn{background:#123653;border:1px solid var(--line);color:white;border-radius:13px;padding:11px 15px;font-weight:700}.menuBtn:hover,.btn.secondary:hover{background:#1b4b70}.nav{position:fixed;z-index:8;right:20px;top:78px;width:min(300px,calc(100vw - 40px));padding:12px;background:#0b2743f5;border:1px solid #83d7ff55;border-radius:20px;box-shadow:0 20px 60px #0008;opacity:0;transform:translateY(-12px) scale(.97);pointer-events:none;transition:.25s}.nav.open{opacity:1;transform:none;pointer-events:auto}.nav a{display:block;color:#eaf8ff;text-decoration:none;padding:14px;border-radius:12px}.nav a:hover{background:#174466}
-.hero{max-width:1120px;margin:auto;padding:100px 24px 80px;text-align:center}.eyebrow{color:var(--ice);letter-spacing:.24em;font-size:12px;font-weight:800}.hero h1{font-size:clamp(42px,8vw,86px);line-height:1.02;margin:18px 0 15px;letter-spacing:-.06em;text-shadow:0 5px 35px #66caff55}.hero h1 span{color:var(--ice)}.hero p{max-width:650px;margin:0 auto;color:var(--muted);line-height:1.8}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}.btn{padding:14px 21px;border-radius:14px;font-weight:800;transition:.2s}.btn.primary{color:#05213a;background:linear-gradient(135deg,#d9f7ff,#62bff0);box-shadow:0 8px 30px #4aa9e855}.btn.primary:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{color:white;background:#123653;border:1px solid var(--line)}
-.chip{display:inline-flex;border:1px solid #8bd8ff55;background:#9bdfff12;color:#c9f0ff;padding:8px 13px;border-radius:30px;font-size:12px;margin-top:28px}
-.section{max-width:1080px;margin:0 auto;padding:35px 24px 65px}.section h2{font-size:clamp(26px,4vw,38px);margin:0 0 10px}.sub{color:var(--muted);line-height:1.7;margin:0 0 24px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{padding:24px;border:1px solid var(--line);background:var(--panel);border-radius:20px;backdrop-filter:blur(10px);box-shadow:0 15px 40px #0002}.card .ico{font-size:26px}.card h3{margin:14px 0 8px}.card p{margin:0;color:var(--muted);line-height:1.65;font-size:14px}
-.panel{max-width:760px;margin:0 auto;padding:28px;border:1px solid var(--line);background:var(--panel);border-radius:22px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:13px;color:#d7efff;font-weight:700}.field input,.field select{width:100%;padding:13px 14px;border-radius:12px;border:1px solid #85c9ed44;background:#061b30;color:white;font:inherit;outline:none}.field input:focus,.field select:focus{border-color:var(--ice)}.check{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:13px;line-height:1.6;margin:16px 0}.notice{border:1px solid #f5cb7255;background:#f5cb7210;padding:13px 15px;border-radius:12px;color:#f5dfad;font-size:13px;line-height:1.6;margin:14px 0}
-footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;color:#86a9c2;font-size:12px}.modal{position:fixed;inset:0;z-index:20;background:#020b16cc;display:none;place-items:center;padding:20px}.modal.show{display:grid}.modalbox{width:min(440px,100%);padding:25px;border:1px solid #8bd8ff55;border-radius:20px;background:#0b2743;box-shadow:0 20px 80px #0009}.modalbox h3{margin-top:0}.close{float:right;color:white;background:#173b5a;border-radius:9px;padding:6px 10px}.muted{color:var(--muted);font-size:13px;line-height:1.7}
-@media(max-width:600px){.hero{padding-top:76px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.top{padding:14px 18px}}
-</style>
-</head>
-<body>
-<header class="top"><a class="brand" href="#" style="color:inherit;text-decoration:none"><span class="logo">❄</span><span>TORRENTO TEAM<small>WINTER EDITION</small></span></a><button class="menuBtn" id="menuBtn" aria-expanded="false">☰ ՆԱՎԻԳԱՑԻԱ</button></header>
-<nav class="nav" id="nav"><a href="#home">❄ Գլխավոր</a><a href="#features">✦ Մեր թիմը</a><a href="#apply">📨 Ուղարկել հայտ</a><a href="#info">📋 INFORMATION</a><a href="#account">👤 Պրոֆիլ</a></nav>
-<main>
-<section class="hero" id="home"><div class="eyebrow">✦ MINECRAFT COMMUNITY ✦</div><h1>TORRENTO<br><span>TEAM</span></h1><p>Միացիր մեր Minecraft թիմին, դարձիր համայնքի մի մասը և ստեղծիր նոր ձմեռային արկածներ մեզ հետ։</p><div class="actions"><a class="btn primary" href="#apply">ԴԻՄԵԼ ԹԻՄԻՆ ❄</a><a class="btn secondary" href="#features">ԻՄԱՆԱԼ ԱՎԵԼԻՆ</a></div><div class="chip">☃ Ձմեռային աշխարհ • Նոր հնարավորություններ</div></section>
-<section class="section" id="features"><h2>Մեր համայնքը</h2><p class="sub">Մի վայր՝ Minecraft-ի սիրահարների, թիմային աշխատանքի և նոր ընկերությունների համար։</p><div class="cards"><article class="card"><div class="ico">🏔️</div><h3>Մեր թիմը</h3><p>Միացիր ակտիվ համայնքին և մասնակցիր մեր նախագծերին։</p></article><article class="card"><div class="ico">🎄</div><h3>Ձմեռային մթնոլորտ</h3><p>Ամանորյա ձևավորում, ձյուն և տոնական տրամադրություն։</p></article><article class="card"><div class="ico">🛡️</div><h3>Թիմային խաղ</h3><p>Հարգանք, համագործակցություն և արդար խաղ բոլորի համար։</p></article></div></section>
-<section class="section" id="apply"><h2>Ուղարկել հայտ</h2><p class="sub">Լրացրու հայտը՝ թիմին միանալու համար։ Անձնական տվյալներ մի՛ գրիր. օգտագործիր քո Minecraft nickname-ը։</p><div class="panel"><div id="closedNotice" class="notice" hidden>Ներողություն, այս պահին ընդունելությունը փակ է։</div><form id="application"><div class="formgrid"><div class="field full"><label for="mcname">Minecraft nickname *</label><input id="mcname" name="mcname" maxlength="32" required placeholder="Գրիր քո խաղային անունը"></div><div class="field"><label for="age">Տարիքային պահանջ *</label><select id="age" name="age" required><option value="">Ընտրել</option><option value="13+">Հաստատում եմ՝ 13 տարեկան կամ ավելի եմ</option></select></div><div class="field"><label for="version">Minecraft տարբերակ *</label><select id="version" name="version" required><option value="">Ընտրել</option><option>1.8</option><option>1.9</option><option>1.21</option><option>Այլ</option></select></div><div class="field full" id="otherWrap" hidden><label for="otherVersion">Գրիր քո տարբերակը</label><input id="otherVersion" maxlength="20"></div></div><label class="check"><input type="checkbox" id="terms" required><span>Համաձայն եմ թիմի Terms of Service կանոններին։</span></label><div class="notice">Հայտերի ուղարկման և կարգավիճակի պահպանման համար անհրաժեշտ է միացնել անվտանգ backend։ Այս էջում Discord webhook-ի գաղտնի բանալին չի տեղադրվում։</div><button class="btn primary" type="submit" style="width:100%">ՈՒՂԱՐԿԵԼ ՀԱՅՏԸ</button><p id="formMessage" class="muted" role="status"></p></form></div></section>
-<section class="section" id="info"><h2>INFORMATION</h2><p class="sub">Այստեղ կհայտնվի քո ուղարկած հայտի ընթացիկ կարգավիճակը։</p><div class="panel"><div class="muted" id="statusText">Մուտք գործելուց հետո այստեղ կտեսնես հայտիդ կարգավիճակը՝ սպասման մեջ, հաստատված կամ մերժված։</div></div></section>
-<section class="section" id="account"><h2>Քո պրոֆիլը</h2><p class="sub">Հետագա տարբերակում այստեղ հնարավոր կլինի ընտրել պրոֆիլի նկար և Minecraft nickname։</p><div class="panel"><div class="muted">Հաշիվների իրական գրանցումը և անձնական պրոֆիլների պահպանումը կավելացվեն backend-ի միացումից հետո։ GitHub Pages-ը միայն ստատիկ կայք է և ինքնուրույն չի ապահովում անվտանգ գրանցում կամ ադմինների մուտք։</div><div class="actions" style="justify-content:flex-start"><button class="btn secondary" id="loginBtn">ՄՈՒՏՔ</button><button class="btn primary" id="registerBtn">ԳՐԱՆՑՎԵԼ</button></div></div></section>
-</main>
-<footer>© 2026 TorrentoTeam • Made for Minecraft community ❄</footer>
-<div class="modal" id="accountModal"><div class="modalbox"><button class="close" id="closeModal">✕</button><h3 id="modalTitle">Հաշիվ</h3><p class="muted">Անվտանգ գրանցումը կմիանա backend-ի կարգավորումից հետո։</p><button class="btn primary" id="modalOk">Լավ</button></div></div>
-<script>
-const $=s=>document.querySelector(s);
-const nav=$('#nav'),menu=$('#menuBtn');
-menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
-$('#version').addEventListener('change',e=>$('#otherWrap').hidden=e.target.value!=='Այլ');
-$('#application').addEventListener('submit',e=>{e.preventDefault();$('#formMessage').textContent='Հայտերի համակարգը դեռ միացված չէ։ Սպասիր backend-ի կարգավորմանը։';});
-function modal(title){$('#modalTitle').textContent=title;$('#accountModal').classList.add('show')}
-$('#loginBtn').onclick=()=>modal('Մուտք գործել');$('#registerBtn').onclick=()=>modal('Գրանցվել');$('#closeModal').onclick=$('#modalOk').onclick=()=>$('#accountModal').classList.remove('show');
-/* Site owner configuration: set false when applications are closed. */
-const APPLICATIONS_OPEN=true;$('#closedNotice').hidden=APPLICATIONS_OPEN;$('#application').querySelectorAll('input,select,button').forEach(el=>el.disabled=!APPLICATIONS_OPEN);
-</script>
-</body></html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071a32" />
+    <meta name="description" content="TorrentoTeam — Minecraft թիմի ձմեռային համայնք" />
+    <title>TorrentoTeam • Winter Edition</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
